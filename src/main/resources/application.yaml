@@ -1,0 +1,9 @@
+spring :
+  banner :
+    location : banner-store.txt
+store:
+  name: "Indivara Mini Store"
+  city: "Jakarta"
+  currency: "IDR"
+  max-daily-order: 100
+  active: true
